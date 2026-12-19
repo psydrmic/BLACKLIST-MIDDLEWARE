@@ -26,3 +26,5 @@ ip,reason,banned_at
 66.132.159.103,"Chemin piège : phpinfo",2026-12-18T17:06:29+00:00
 104.248.37.4,"Chemin piège : administrator/components/com_jce/jce.xml",2026-12-18T18:22:40+00:00
 34.92.248.33,"Chemin piège : phpinfo",2026-12-19T00:08:42+00:00
+103.190.0.126,"Chemin piège : wp-admin",2026-12-19T04:07:16+00:00
+193.47.62.120,"Chemin piège : wp-content/plugins/ays-chatgpt-assistant/readme.txt",2026-12-19T04:07:29+00:00
