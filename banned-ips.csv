@@ -32,3 +32,4 @@ ip,reason,banned_at
 45.148.10.123,"Chemin piège : wp-content/debug.log",2026-12-19T18:27:21+00:00
 20.226.92.40,"Chemin piège : wp-admin",2026-12-19T21:03:25+00:00
 85.11.167.37,"Chemin piège : phpinfo",2026-12-20T06:56:39+00:00
+35.210.94.212,"Chemin piège : phpmyadmin",2026-12-20T07:24:34+00:00
