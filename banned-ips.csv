@@ -34,3 +34,4 @@ ip,reason,banned_at
 85.11.167.37,"Chemin piège : phpinfo",2026-12-20T06:56:39+00:00
 35.210.94.212,"Chemin piège : phpmyadmin",2026-12-20T07:24:34+00:00
 34.96.61.106,"Chemin piège : _profiler/phpinfo",2026-12-20T09:41:46+00:00
+159.89.169.53,"Chemin piège : cgi-bin/luci/;stok=/locale",2026-12-20T12:12:24+00:00
